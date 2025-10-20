@@ -1,0 +1,15 @@
+# .htaccess
+RewriteEngine On
+
+# Handle 404 errors
+ErrorDocument 404 /error/404.php
+
+# Allow access to assets
+<Directory "/assets">
+    Require all granted
+</Directory>
+
+# Security - deny access to config files
+<Files "config.php">
+    Require all denied
+</Files>

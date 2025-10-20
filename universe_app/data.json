@@ -1,0 +1,167 @@
+[
+    {
+        "type": "galaxy",
+        "id": "milky-way",
+        "title": "Galaksi Bima Sakti",
+        "description": "Galaksi spiral berpalang tempat tata surya kita berada.",
+        "facts": [
+            "Diameter: 100.000 tahun cahaya",
+            "Jumlah bintang: 100-400 miliar",
+            "Lubang hitam pusat: Sagitarius A*"
+        ]
+    },
+    {
+        "type": "planet",
+        "id": "earth",
+        "title": "Bumi",
+        "description": "Planet ketiga dari Matahari, satu-satunya yang diketahui mendukung kehidupan.",
+        "facts": [
+            "Jarak dari Matahari: 150 juta km",
+            "Satelit alami: 1 (Bulan)",
+            "Periode orbit: 365,25 hari"
+        ]
+    },
+    {
+        "type": "star",
+        "id": "sun",
+        "title": "Matahari",
+        "description": "Bintang pusat tata surya kita.",
+        "facts": [
+            "Diameter: 1,39 juta km",
+            "Usia: ~4,6 miliar tahun",
+            "Tipe spektral: G2V"
+        ]
+    },
+    {
+        "type": "planet",
+        "id": "mars",
+        "title": "Mars",
+        "description": "Planet keempat dari Matahari, dikenal sebagai Planet Merah.",
+        "facts": [
+            "Diameter: 6.779 km",
+            "Jumlah satelit: 2 (Phobos, Deimos)",
+            "Periode orbit: 687 hari Bumi"
+        ]
+    },
+    {
+        "type": "planet",
+        "id": "jupiter",
+        "title": "Jupiter",
+        "description": "Planet terbesar di tata surya.",
+        "facts": [
+            "Diameter: 139.820 km",
+            "Jumlah satelit alami: 95+",
+            "Periode orbit: 12 tahun Bumi"
+        ]
+    },
+    {
+        "type": "exoplanet",
+        "id": "kepler-452b",
+        "title": "Kepler-452b",
+        "description": "Exoplanet yang dijuluki 'Bumi 2.0', berada di zona lasyak huni bintang mirip Matahari.",
+        "facts": [
+            "Jarak: 1.400 tahun cahaya",
+            "Ukuran: 1,6 kali Bumi",
+            "Orbit: 385 hari"
+        ]
+    },
+    {
+        "type": "exoplanet",
+        "id": "proxima-b",
+        "title": "Proxima Centauri b",
+        "description": "Exoplanet terdekat dengan Bumi, mengorbit Proxima Centauri.",
+        "facts": [
+            "Jarak: 4,24 tahun cahaya",
+            "Zona layak huni: Ya",
+            "Ukuran: ~1,17 kali Bumi"
+        ]
+    },
+    {
+        "type": "black-hole",
+        "id": "cygnus-x1",
+        "title": "Cygnus X-1",
+        "description": "Lubang hitam biner pertama yang ditemukan manusia.",
+        "facts": [
+            "Massa: 21 kali Matahari",
+            "Jarak: 6.000 tahun cahaya",
+            "Tipe: Stellar Black Hole"
+        ]
+    },
+    {
+        "type": "phenomenon",
+        "id": "gamma-ray-burst",
+        "title": "Gamma-Ray Burst (GRB)",
+        "description": "Ledakan energi terbesar di alam semesta yang diamati, memancarkan sinar gamma.",
+        "facts": [
+            "Durasi: milidetik hingga menit",
+            "Energi: Setara dengan seluruh galaksi",
+            "Sumber: Supernova atau merger bintang neutron"
+        ]
+    },
+    {
+        "type": "phenomenon",
+        "id": "dark-matter",
+        "title": "Materi Gelap",
+        "description": "Materi misterius yang tidak terlihat, tetapi memengaruhi gravitasi galaksi.",
+        "facts": [
+            "Membentuk 27% alam semesta",
+            "Tidak memancarkan cahaya",
+            "Hanya terdeteksi lewat efek gravitasi"
+        ]
+    },
+    {
+        "type": "phenomenon",
+        "id": "dark-energy",
+        "title": "Energi Gelap",
+        "description": "Kekuatan misterius yang mempercepat ekspansi alam semesta.",
+        "facts": [
+            "Membentuk 68% alam semesta",
+            "Efek: Ekspansi semakin cepat",
+            "Masih belum dipahami penuh"
+        ]
+    },
+    {
+        "type": "phenomenon",
+        "id": "wormhole",
+        "title": "Wormhole",
+        "description": "Terowongan hipotesis yang menghubungkan dua titik ruang-waktu.",
+        "facts": [
+            "Dikenal juga sebagai Einstein-Rosen Bridge",
+            "Mungkin bisa untuk perjalanan antar galaksi",
+            "Belum pernah dibuktikan ada"
+        ]
+    },
+    {
+        "type": "object",
+        "id": "magnetar",
+        "title": "Magnetar",
+        "description": "Jenis bintang neutron dengan medan magnet terkuat di alam semesta.",
+        "facts": [
+            "Medan magnet: 1 kuadriliun kali Bumi",
+            "Energi dilepaskan dalam semburan sinar-X",
+            "Umur: Pendek, beberapa ribu tahun"
+        ]
+    },
+    {
+        "type": "object",
+        "id": "white-dwarf",
+        "title": "White Dwarf",
+        "description": "Sisa inti bintang setelah kehabisan bahan bakar nuklir.",
+        "facts": [
+            "Ukuran: Mirip Bumi",
+            "Massa: Mirip Matahari",
+            "Akhir kehidupan bintang kecil"
+        ]
+    },
+    {
+        "type": "object",
+        "id": "brown-dwarf",
+        "title": "Brown Dwarf",
+        "description": "Objek langit yang terlalu besar untuk jadi planet, tapi terlalu kecil untuk jadi bintang.",
+        "facts": [
+            "Massa: 13-80 kali Jupiter",
+            "Tidak bisa fusi hidrogen penuh",
+            "Dikenal sebagai 'bintang gagal'"
+        ]
+    }
+]
